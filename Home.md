@@ -1,5 +1,8 @@
 Ontwerp en maak een responsive, interactive, accessible website voor een startup, waar de huisstijl van de opdrachtgever word toegepast.
 
+1. [Analyseren](https://github.com/lisagjh/the-startup/wiki/1.-Analyseren-%F0%9F%94%8D)
+2. 
+
 # Sprint Overview
 
 Focus sprint 6 - Je gebruikt fundamentele principes van het web voor het ontwerpen en ontwikkelen van eenvoudige gebruiksvriendelijke interactieve toepassingen voor een opdrachtgever.
