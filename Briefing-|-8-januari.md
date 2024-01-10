@@ -36,6 +36,8 @@ Organisational design: veel organisaties weten niet wat ze willen, zorgen dat ie
 
 ‘We willen een webpage (Homepage) voor het merk Caelor waar we een nieuwe visuele identiteit voor hebben gemaakt’
 
+Huidige homepage: https://caelor.com/
+
 * Homepage 
 * Product carousel
 * Gebruiker: bedrijven
