@@ -34,7 +34,7 @@ Organisational design: veel organisaties weten niet wat ze willen, zorgen dat ie
 
 ### Opdrachtomschrijving
 
-‘We willen een webpage (Homepage) voor het merk Caelor waar we een nieuwe visuele identiteit voor hebben gemaakt’
+‘We willen een webpage (Homepage) voor het bedrijf Caelor waar we een nieuwe visuele identiteit voor hebben gemaakt’
 
 Huidige homepage: https://caelor.com/
 
