@@ -30,6 +30,8 @@ Verder was er ook het idee om de "about us" en "our apps" van plaats te wisselen
 
 Bij een van de groepsgenoten was er feedback om meer met de typografie te doen, wat ik ook nog wel kan doen denk ik. Ook het idee om een darkmode switch toe te voegen, wat ik ook zou willen doen als er tijd over is, gezien er ook versies zijn van mijn header achtergrond met zwart. 
 
-Dus:
+To Do:
+- [ ] header groter maken
 - [ ] apps omhoog 
-
+- [ ] wavy border vervangen door boog die past bij logo
+- [ ] typografie deel van het design maken
