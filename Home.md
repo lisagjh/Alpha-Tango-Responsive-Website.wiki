@@ -17,6 +17,27 @@ Ontwerp en maak een responsive, interactive, accessible website voor een startup
 
 Focus sprint 6 - Je gebruikt fundamentele principes van het web voor het ontwerpen en ontwikkelen van eenvoudige gebruiksvriendelijke interactieve toepassingen voor een opdrachtgever.
 
+## Week 1
+
+- [x] Eerste werkende versie van de website af
+
+## Week 2 
+
+Woensdag:
+- [ ] Werkende interactie toegevoegd
+
+Vrijdag:
+- [ ] User test uitvoeren
+
+
+## week 3 
+ 
+Woensdag: 
+- [ ] Refactored versie af
+
+Vrijdag: 
+- [ ] Retrospect
+
 ## Definition of Done
 
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
