@@ -59,3 +59,7 @@ To Do:
 * idee is goed, maak het ruimtelijker en probeer het speelser te krijgen qua design.
 * Leg uit wat caelor zelf is voordat je de product carousel laat zien
 
+
+## 12 januari
+
+Vandaag begonnen met het maken van de interactie. Het was gelukt om ervoor te zorgen dat als je op het app icoon klikt, de beschrijving tevoorschijn komt er onder. Hierna wilde ik door met de twee tabs voor Jira en Confluence, en toen ging het mis. Hierna te gefrustreerd om verder te werken :) maandag weer een kans
