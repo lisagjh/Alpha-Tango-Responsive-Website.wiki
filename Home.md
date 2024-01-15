@@ -24,10 +24,14 @@ Focus sprint 6 - Je gebruikt fundamentele principes van het web voor het ontwerp
 ## Week 2 
 
 Maandag: 
-- [x] Responsive en accessible (100% lighthouse score)
+- [x] Accessible (100% lighthouse score)
 
 Woensdag:
-- [ ] Werkende interactie toegevoegd
+- [x] Werkende interactie toegevoegd
+- [ ] Scroll Snap Align
+
+Donderdag:
+- [ ] Responsive
 
 Vrijdag:
 - [ ] User test uitvoeren
