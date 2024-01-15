@@ -24,7 +24,7 @@ Focus sprint 6 - Je gebruikt fundamentele principes van het web voor het ontwerp
 ## Week 2 
 
 Maandag: 
-- [ ] Responsive en accessible (100% lighthouse score)
+- [x] Responsive en accessible (100% lighthouse score)
 
 Woensdag:
 - [ ] Werkende interactie toegevoegd
@@ -37,6 +37,10 @@ Vrijdag:
  
 Woensdag: 
 - [ ] Refactored versie af
+- [ ] Website volledig af, ready voor Sprint Review!
+
+Donderdag:
+- [ ] Sprint Review @ Alpha Tango
 
 Vrijdag: 
 - [ ] Retrospect
