@@ -63,3 +63,11 @@ To Do:
 ## 12 januari
 
 Vandaag begonnen met het maken van de interactie. Het was gelukt om ervoor te zorgen dat als je op het app icoon klikt, de beschrijving tevoorschijn komt er onder. Hierna wilde ik door met de twee tabs voor Jira en Confluence, en toen ging het mis. Hierna te gefrustreerd om verder te werken :) maandag weer een kans
+
+## 15 januari
+
+[wireflow en breakdown getekend](https://github.com/lisagjh/the-startup/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F#wireflow---carousel). Daarna dit gaan coderen:
+
+![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/d41f3084-7c69-4ff0-81e5-6369ed375edb)
+
+De tabs werken nu perfect zoals ik wil. Ik ben erg lang bezig geweest met zelf van alles proberen, googlen, youtube videos kijken, artikelen lezen, en uiteindelijk de hulp van chatgpt ingeschakeld hiervoor. Dit heb ik niet eerder gebruikt voor code, omdat ik het liever zelf doe. Maar ik was thuis aan het werk, dus er was ook niemand beschikbaar om het aan te vragen en ik wilde gewoon lekker door. De code van chatgpt werkte ook niet meteen perfect, ik heb het een beetje aangepast zodat het nu wel helemaal goed werkt.
