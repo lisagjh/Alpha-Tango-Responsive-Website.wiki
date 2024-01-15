@@ -71,3 +71,11 @@ Vandaag begonnen met het maken van de interactie. Het was gelukt om ervoor te zo
 ![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/d41f3084-7c69-4ff0-81e5-6369ed375edb)
 
 De tabs werken nu perfect zoals ik wil. Ik ben erg lang bezig geweest met zelf van alles proberen, googlen, youtube videos kijken, artikelen lezen, en uiteindelijk de hulp van chatgpt ingeschakeld hiervoor. Dit heb ik niet eerder gebruikt voor code, omdat ik het liever zelf doe. Maar ik was thuis aan het werk, dus er was ook niemand beschikbaar om het aan te vragen en ik wilde gewoon lekker door. De code van chatgpt werkte ook niet meteen perfect, ik heb het een beetje aangepast zodat het nu wel helemaal goed werkt.
+
+#### 15 januari pt II
+
+Het werkt! Krijg alleen de scroll-snap niet werkend.. probleem voor later
+
+![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/611c5130-c6b8-421d-b635-2c07bff1de59)
+
+
