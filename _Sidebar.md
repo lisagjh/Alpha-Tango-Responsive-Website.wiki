@@ -1,7 +1,7 @@
 # 🧭 Navigation
 ## 🏠 Home
  
-> [📦 Inhoud]()
+> [📦 Inhoud](https://github.com/lisagjh/the-startup/wiki)
  
 ## 🌱 Development Lifecycle
  
