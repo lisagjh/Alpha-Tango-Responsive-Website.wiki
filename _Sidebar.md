@@ -1,0 +1,18 @@
+# 🧭 Navigation
+## 🏠 Home
+ 
+> [📦 Inhoud]()
+ 
+## 🌱 Development Lifecycle
+ 
+> [🔍 Analyseren](https://github.com/lisagjh/the-startup/wiki/1.-Analyseren-%F0%9F%94%8D) <br>
+> [✏️ Ontwerpen](https://github.com/lisagjh/the-startup/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F) <br>
+> [🔨 Bouwen](https://github.com/lisagjh/the-startup/wiki/3.-Bouwen-%F0%9F%94%A8) <br>
+> [🛠️ Integreren](https://github.com/lisagjh/the-startup/wiki/5.-Testen-%F0%9F%91%80) <br>
+> [👀 Testen](https://github.com/lisagjh/the-startup/wiki/5.-Testen-%F0%9F%91%80) 
+
+ 
+## 🪻 Andere dingen
+ 
+> [✨ Briefing | 08.01.24](https://github.com/lisagjh/the-startup/wiki/Briefing-%7C-8-januari) <br>
+> [📂 Werklog] (https://github.com/lisagjh/the-startup/wiki/Werklog-%F0%9F%93%82)
