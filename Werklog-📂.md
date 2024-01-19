@@ -85,7 +85,9 @@ Vandaag hadden we weer een meeting met Tobias en Lieselot van Alpha Tango.
 
 Feedback: 
 * In de header staat de naam caelor en het wordmark caelor, je kan de naam weg halen en de andere tekst vergroten
-* Werk de nieuwe versie van de carousel verder uit
+* Werk de nieuwe versie van de carousel verder uit, met een lichte achtergrond
 * Leuke animatie bij de header background, werk dat wat netter uit
+
+Ik was niet helemaal blij met hoe de [eerste versie van de carousel](https://github.com/lisagjh/the-startup/wiki/Werklog-%F0%9F%93%82/_edit#15-januari) eruit zag, dus was begonnen met een andere. Deze was met een zwarte achtergrond. Na feedback heb ik dat veranderd naar een lichtgrijs, zodat het wat lichter oogt maar toch een eigen blokje blijft.
 
 ![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/ad3b2bd7-39ae-4c31-9dfd-e6500f56489e)
