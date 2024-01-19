@@ -91,3 +91,31 @@ Feedback:
 Ik was niet helemaal blij met hoe de [eerste versie van de carousel](https://github.com/lisagjh/the-startup/wiki/Werklog-%F0%9F%93%82/_edit#15-januari) eruit zag, dus was begonnen met een andere. Deze was met een zwarte achtergrond. Na feedback heb ik dat veranderd naar een lichtgrijs, zodat het wat lichter oogt maar toch een eigen blokje blijft.
 
 ![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/ad3b2bd7-39ae-4c31-9dfd-e6500f56489e)
+
+## 19 januari - code/design review issues
+
+ik heb een code/design review gedaan met Tom, Yujing, Sammy en Koen. 
+
+* Tom:
+  * https://github.com/TomDeeterink1/the-startup-responsive-interactieve-website/issues/2 
+  * Ik heb een issue geschreven over het gebruik van custom properties. Die worden nu alleen gebruikt voor kleur, maar ook voor padding en margins is eht erg handig. 
+  * Het ontwerp is erg gaaf, en de website ziet er goed uit
+
+* Yujing
+  * https://github.com/yujing-student/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+author%3A%40me+
+  * Ook weer over custom properties voor meer dan kleur
+  * HTMl Validator: search element mag niet in section
+  * bij width van 580px verdwijnt hele menu, daarvoor en daarna is er geen probleem
+  * Goede Accessibility
+
+* Sammy
+  * https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues?q=+is%3Aissue+author%3A%40me+ 
+  * Ook weer over custom properties voor meer dan kleur
+  * HTML validator: zorg dat "for" van de <label> match met het id van de <input>
+  * De download section ziet er op firefox en chrome anders uit, de spacing is anders. (dit zag zij zelf toen ze mee keek, dus in issue gezet)
+  * Erg gaaf ontwerp! 
+
+* Koen
+  * https://github.com/koeenm/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+author%3A%40me+
+  * Ik had hier eigenlijk niks gevonden wat beter kon! het ontwerp is erg gaaf, de code ziet er net uit. Alleen nog een media query voor groot scherm, maar daar is ie nog mee bezig dus ga ik niet in een issue zetten. 
+
