@@ -28,19 +28,23 @@ Maandag:
 
 Woensdag:
 - [x] Werkende interactie toegevoegd
-- [ ] Scroll Snap Align
 
 Donderdag:
-- [ ] Responsive
+- [x] Responsive (grotendeels)
 
 Vrijdag:
-- [ ] User test uitvoeren
+- [x] User test uitvoeren
 
 
 ## week 3 
+
+Maandag:
+- [ ] Volledig responsive
+- [ ] Carousel volledig werkend
  
 Woensdag: 
 - [ ] Refactored versie af
+- [ ] Semantiek verbeterd ([--> feedback Joost](https://github.com/lisagjh/the-startup/issues/26))
 - [ ] Website volledig af, ready voor Sprint Review!
 
 Donderdag:
@@ -57,4 +61,4 @@ Vrijdag:
 - [ ] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 - [ ] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 - [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
-- [ ] De website staat op Github en heeft een live url
+- [x] De website staat op Github en heeft een live url
