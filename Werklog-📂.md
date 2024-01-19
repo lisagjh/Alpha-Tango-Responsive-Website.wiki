@@ -79,3 +79,13 @@ Het werkt! Krijg alleen de scroll-snap niet werkend.. probleem voor later
 ![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/611c5130-c6b8-421d-b635-2c07bff1de59)
 
 
+## 18 januari
+
+Vandaag hadden we weer een meeting met Tobias en Lieselot van Alpha Tango. 
+
+Feedback: 
+* In de header staat de naam caelor en het wordmark caelor, je kan de naam weg halen en de andere tekst vergroten
+* Werk de nieuwe versie van de carousel verder uit
+* Leuke animatie bij de header background, werk dat wat netter uit
+
+![afbeelding](https://github.com/lisagjh/the-startup/assets/131701505/ad3b2bd7-39ae-4c31-9dfd-e6500f56489e)
