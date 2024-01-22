@@ -119,3 +119,15 @@ ik heb een code/design review gedaan met Tom, Yujing, Sammy en Koen.
   * https://github.com/koeenm/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+author%3A%40me+
   * Ik had hier eigenlijk niks gevonden wat beter kon! het ontwerp is erg gaaf, de code ziet er net uit. Alleen nog een media query voor groot scherm, maar daar is ie nog mee bezig dus ga ik niet in een issue zetten. 
 
+
+## 22 januari - finished product
+
+helemaal blij. zo goed als af. laatste puntjes op de i:
+
+- [ ] toegankelijkheid
+- [ ] validator
+- [ ] semantiek 
+
+![Screenshot 2024-01-22 at 20-43-27 Home - Caelor](https://github.com/lisagjh/the-startup/assets/131701505/060ecaad-6e37-4e3e-a33d-aa063f92811a)
+
+
