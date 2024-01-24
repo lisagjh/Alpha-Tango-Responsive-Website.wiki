@@ -8,8 +8,6 @@ Briefing | Alpha Tango
 
 Tobias van Veen
 
-[Tobias@alphatango.com](mailto:Tobias@alphatango.com)
-
 Achtergrondinformatie
 
 Start: maandag 8 januari
