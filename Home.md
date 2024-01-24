@@ -39,13 +39,13 @@ Vrijdag:
 ## week 3 
 
 Maandag:
-- [ ] Volledig responsive
-- [ ] Carousel volledig werkend
+- [x] Volledig responsive
+- [x] Carousel volledig werkend
  
 Woensdag: 
-- [ ] Refactored versie af
+- [x] Refactored versie af
 - [ ] Semantiek verbeterd ([--> feedback Joost](https://github.com/lisagjh/the-startup/issues/26))
-- [ ] Website volledig af, ready voor Sprint Review!
+- [x] Website volledig af, ready voor Sprint Review!
 
 Donderdag:
 - [ ] Sprint Review @ Alpha Tango
