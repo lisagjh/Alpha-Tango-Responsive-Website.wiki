@@ -130,4 +130,11 @@ helemaal blij. zo goed als af. laatste puntjes op de i:
 
 ![Screenshot 2024-01-22 at 20-43-27 Home - Caelor](https://github.com/lisagjh/the-startup/assets/131701505/060ecaad-6e37-4e3e-a33d-aa063f92811a)
 
+### 22 januari - closed issues
+
+* [Opent een div maar sluit hem niet](https://github.com/lisagjh/the-startup/issues/25) : div gesloten
+* [Comments vermijden op live versie ivm onnodige regels en ziet er niet clean uit](https://github.com/lisagjh/the-startup/issues/27) : ik denk dat dit ging om oude code die ik in comments had gezet. Deze code heb ik verwijdert uit de index.html en verplaatst naar de trash.html . Andere comments bij de JS heb ik laten staan.
+* [img src gebruikt onduidelijke source](https://github.com/lisagjh/the-startup/issues/24) : door de spaties in de map naam en bestand naam gaf de html validator dit aan. Ik heb de namen hiervan verandert zodat er geen spaties meer in zitten.
+* [html is nog niet helemaal semantisch](https://github.com/lisagjh/the-startup/issues/19) : weet ik :( is een probleem. volgende sprint wil ik hier aan werken.
+* [code comments toevoegen zodat je weet wat je doet](https://github.com/lisagjh/the-startup/issues/22) : paar comments toegevoegd bij js. weet verder wat het doet :)
 
