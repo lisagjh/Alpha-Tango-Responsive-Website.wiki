@@ -94,7 +94,7 @@ Ik was niet helemaal blij met hoe de [eerste versie van de carousel](https://git
 
 ## 19 januari - code/design review issues
 
-ik heb een code/design review gedaan met Tom, Yujing, Sammy en Koen. 
+ik heb een code/design review gedaan met Tom, Yujing, Sammy en Koen.  Dit zijn de issues die ik heb geschreven:
 
 * Tom:
   * https://github.com/TomDeeterink1/the-startup-responsive-interactieve-website/issues/2 
