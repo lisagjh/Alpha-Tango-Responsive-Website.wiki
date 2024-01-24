@@ -138,3 +138,9 @@ helemaal blij. zo goed als af. laatste puntjes op de i:
 * [html is nog niet helemaal semantisch](https://github.com/lisagjh/the-startup/issues/19) : weet ik :( is een probleem. volgende sprint wil ik hier aan werken.
 * [code comments toevoegen zodat je weet wat je doet](https://github.com/lisagjh/the-startup/issues/22) : paar comments toegevoegd bij js. weet verder wat het doet :)
 
+## 24 januari - de ultieme wiki
+
+Voor de odpracht van vandaag heb ik met Anne en Eva deze wiki gebrainstormd.
+
+![IMG_0141 normaal](https://github.com/lisagjh/the-startup/assets/131701505/a12fa587-feb8-4b05-b649-ffdae07abb79)
+
