@@ -1,15 +1,15 @@
 # 🧭 Navigation
 ## 🏠 Home
  
-> [📦 Inhoud](https://github.com/lisagjh/the-startup/wiki)
+[📦 Inhoud](https://github.com/lisagjh/the-startup/wiki)
  
 ## 🌱 Development Lifecycle
  
-> [🔍 Analyseren](https://github.com/lisagjh/the-startup/wiki/1.-Analyseren-%F0%9F%94%8D) <br>
-> [✏️ Ontwerpen](https://github.com/lisagjh/the-startup/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F) <br>
-> [🔨 Bouwen](https://github.com/lisagjh/the-startup/wiki/3.-Bouwen-%F0%9F%94%A8) <br>
-> [🛠️ Integreren](https://github.com/lisagjh/the-startup/wiki/4.-Integreren-%F0%9F%9B%A0%EF%B8%8F) <br>
-> [👀 Testen](https://github.com/lisagjh/the-startup/wiki/5.-Testen-%F0%9F%91%80) 
+[🔍 Analyseren](https://github.com/lisagjh/the-startup/wiki/1.-Analyseren-%F0%9F%94%8D) <br>
+[✏️ Ontwerpen](https://github.com/lisagjh/the-startup/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F) <br>
+[🔨 Bouwen](https://github.com/lisagjh/the-startup/wiki/3.-Bouwen-%F0%9F%94%A8) <br>
+[🛠️ Integreren](https://github.com/lisagjh/the-startup/wiki/4.-Integreren-%F0%9F%9B%A0%EF%B8%8F) <br>
+[👀 Testen](https://github.com/lisagjh/the-startup/wiki/5.-Testen-%F0%9F%91%80) 
 
  
 ## 🪻 Andere dingen
