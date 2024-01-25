@@ -14,8 +14,8 @@
  
 ## 🪻 Andere dingen
  
-> [✨ Briefing 08.01.24 ](https://github.com/lisagjh/the-startup/wiki/Briefing-%7C-8-januari) <br>
-> [📂 Werklog](https://github.com/lisagjh/the-startup/wiki/Werklog-%F0%9F%93%82) <br>
-> [💻 Sprint Review](https://github.com/lisagjh/Alpha-Tango-Responsive-Website/wiki/Sprint-Review-%F0%9F%92%BB)
+[✨ Briefing 08.01.24 ](https://github.com/lisagjh/the-startup/wiki/Briefing-%7C-8-januari) <br>
+[📂 Werklog](https://github.com/lisagjh/the-startup/wiki/Werklog-%F0%9F%93%82) <br>
+[💻 Sprint Review](https://github.com/lisagjh/Alpha-Tango-Responsive-Website/wiki/Sprint-Review-%F0%9F%92%BB)
 
 
